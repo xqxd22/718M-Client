@@ -1,0 +1,1716 @@
+{
+  "client": "718M Client",
+  "module_count": 240,
+  "categories": [
+    {
+      "name": "Player & Movement",
+      "modules": [
+        {
+          "id": "m001_noclip",
+          "name": "Noclip",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m002_safe_mode",
+          "name": "Safe Mode",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m003_player_speed",
+          "name": "Player Speed",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m004_jump_assist",
+          "name": "Jump Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m005_gravity_control",
+          "name": "Gravity Control",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m006_dash_assist",
+          "name": "Dash Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m007_air_control",
+          "name": "Air Control",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m008_ground_snap",
+          "name": "Ground Snap",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m009_auto_stabilise",
+          "name": "Auto Stabilise",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m010_edge_protection",
+          "name": "Edge Protection",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m011_slope_assist",
+          "name": "Slope Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m012_movement_lock",
+          "name": "Movement Lock",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m013_movement_reset",
+          "name": "Movement Reset",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m014_teleport_marker",
+          "name": "Teleport Marker",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m015_position_display",
+          "name": "Position Display",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m016_velocity_display",
+          "name": "Velocity Display",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m017_player_trail",
+          "name": "Player Trail",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m018_player_ghost",
+          "name": "Player Ghost",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m019_dual_player_display",
+          "name": "Dual Player Display",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m020_second_player_sync",
+          "name": "Second Player Sync",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m021_ship_assist",
+          "name": "Ship Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m022_wave_assist",
+          "name": "Wave Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m023_ball_assist",
+          "name": "Ball Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m024_ufo_assist",
+          "name": "UFO Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m025_robot_assist",
+          "name": "Robot Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m026_spider_assist",
+          "name": "Spider Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m027_swing_assist",
+          "name": "Swing Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m028_platformer_assist",
+          "name": "Platformer Assist",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m029_input_display",
+          "name": "Input Display",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m030_hold_indicator",
+          "name": "Hold Indicator",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m031_release_indicator",
+          "name": "Release Indicator",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m032_click_counter",
+          "name": "Click Counter",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m033_jump_counter",
+          "name": "Jump Counter",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m034_death_counter",
+          "name": "Death Counter",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m035_attempt_counter",
+          "name": "Attempt Counter",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m036_session_timer",
+          "name": "Session Timer",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m037_level_timer",
+          "name": "Level Timer",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m038_progress_tracker",
+          "name": "Progress Tracker",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m039_checkpoint_tracker",
+          "name": "Checkpoint Tracker",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m040_player_state",
+          "name": "Player State",
+          "category": "Player & Movement",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    },
+    {
+      "name": "Gameplay",
+      "modules": [
+        {
+          "id": "m041_speedhack",
+          "name": "Speedhack",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m042_fps_bypass",
+          "name": "FPS Bypass",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m043_auto_retry",
+          "name": "Auto Retry",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m044_auto_checkpoint",
+          "name": "Auto Checkpoint",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m045_instant_respawn",
+          "name": "Instant Respawn",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m046_practice_mode_helper",
+          "name": "Practice Mode Helper",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m047_start_position_helper",
+          "name": "Start Position Helper",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m048_completion_practice",
+          "name": "Completion Practice",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m049_input_buffer",
+          "name": "Input Buffer",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m050_click_assist",
+          "name": "Click Assist",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m051_hold_assist",
+          "name": "Hold Assist",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m052_release_assist",
+          "name": "Release Assist",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m053_frame_step",
+          "name": "Frame Step",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m054_pause_on_focus_loss",
+          "name": "Pause on Focus Loss",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m055_resume_on_focus",
+          "name": "Resume on Focus",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m056_music_sync",
+          "name": "Music Sync",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m057_music_offset",
+          "name": "Music Offset",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m058_auto_pause",
+          "name": "Auto Pause",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m059_auto_start",
+          "name": "Auto Start",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m060_auto_safe_reset",
+          "name": "Auto Safe Reset",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m061_session_recorder",
+          "name": "Session Recorder",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m062_session_replay",
+          "name": "Session Replay",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m063_input_recorder",
+          "name": "Input Recorder",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m064_input_playback",
+          "name": "Input Playback",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m065_attempt_splitter",
+          "name": "Attempt Splitter",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m066_progress_splitter",
+          "name": "Progress Splitter",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m067_personal_best_tracker",
+          "name": "Personal Best Tracker",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m068_best_run_tracker",
+          "name": "Best Run Tracker",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m069_run_comparison",
+          "name": "Run Comparison",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m070_practice_segment_manager",
+          "name": "Practice Segment Manager",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m071_checkpoint_manager",
+          "name": "Checkpoint Manager",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m072_level_route_notes",
+          "name": "Level Route Notes",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m073_click_latency_display",
+          "name": "Click Latency Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m074_frame_time_display",
+          "name": "Frame Time Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m075_refresh_rate_display",
+          "name": "Refresh Rate Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m076_delta_time_display",
+          "name": "Delta Time Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m077_physics_time_display",
+          "name": "Physics Time Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m078_game_state_display",
+          "name": "Game State Display",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m079_gameplay_profiles",
+          "name": "Gameplay Profiles",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m080_auto_practice_exit",
+          "name": "Auto Practice Exit",
+          "category": "Gameplay",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    },
+    {
+      "name": "Practice & Training",
+      "modules": [
+        {
+          "id": "m081_practice_overlay",
+          "name": "Practice Overlay",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m082_practice_timer",
+          "name": "Practice Timer",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m083_practice_progress",
+          "name": "Practice Progress",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m084_practice_checkpoints",
+          "name": "Practice Checkpoints",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m085_checkpoint_labels",
+          "name": "Checkpoint Labels",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m086_checkpoint_notes",
+          "name": "Checkpoint Notes",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m087_checkpoint_export",
+          "name": "Checkpoint Export",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m088_checkpoint_import",
+          "name": "Checkpoint Import",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m089_practice_route",
+          "name": "Practice Route",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m090_practice_ghost",
+          "name": "Practice Ghost",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m091_practice_playback",
+          "name": "Practice Playback",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m092_practice_statistics",
+          "name": "Practice Statistics",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m093_death_map",
+          "name": "Death Map",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m094_death_heatmap",
+          "name": "Death Heatmap",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m095_attempt_history",
+          "name": "Attempt History",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m096_segment_statistics",
+          "name": "Segment Statistics",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m097_segment_loop",
+          "name": "Segment Loop",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m098_segment_repeat",
+          "name": "Segment Repeat",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m099_segment_marker",
+          "name": "Segment Marker",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m100_segment_notes",
+          "name": "Segment Notes",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m101_start_position_list",
+          "name": "Start Position List",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m102_start_position_search",
+          "name": "Start Position Search",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m103_start_position_rename",
+          "name": "Start Position Rename",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m104_start_position_delete",
+          "name": "Start Position Delete",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m105_start_position_export",
+          "name": "Start Position Export",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m106_start_position_import",
+          "name": "Start Position Import",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m107_auto_checkpoint_label",
+          "name": "Auto Checkpoint Label",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m108_checkpoint_screenshot",
+          "name": "Checkpoint Screenshot",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m109_practice_hud",
+          "name": "Practice HUD",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m110_practice_input_hud",
+          "name": "Practice Input HUD",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m111_practice_music_control",
+          "name": "Practice Music Control",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m112_practice_speed_presets",
+          "name": "Practice Speed Presets",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m113_practice_frame_step",
+          "name": "Practice Frame Step",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m114_practice_pause_menu",
+          "name": "Practice Pause Menu",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m115_practice_reset_button",
+          "name": "Practice Reset Button",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m116_practice_quick_restart",
+          "name": "Practice Quick Restart",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m117_practice_session_save",
+          "name": "Practice Session Save",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m118_practice_session_load",
+          "name": "Practice Session Load",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m119_practice_summary",
+          "name": "Practice Summary",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m120_training_reminders",
+          "name": "Training Reminders",
+          "category": "Practice & Training",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    },
+    {
+      "name": "Visuals",
+      "modules": [
+        {
+          "id": "m121_hitbox_overlay",
+          "name": "Hitbox Overlay",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m122_player_hitbox",
+          "name": "Player Hitbox",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m123_object_hitboxes",
+          "name": "Object Hitboxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m124_hazard_hitboxes",
+          "name": "Hazard Hitboxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m125_solid_hitboxes",
+          "name": "Solid Hitboxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m126_slope_hitboxes",
+          "name": "Slope Hitboxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m127_trigger_hitboxes",
+          "name": "Trigger Hitboxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m128_collision_boxes",
+          "name": "Collision Boxes",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m129_collision_points",
+          "name": "Collision Points",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m130_object_outlines",
+          "name": "Object Outlines",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m131_hazard_outlines",
+          "name": "Hazard Outlines",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m132_player_outline",
+          "name": "Player Outline",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m133_trajectory_line",
+          "name": "Trajectory Line",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m134_jump_arc",
+          "name": "Jump Arc",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m135_wave_path",
+          "name": "Wave Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m136_ship_path",
+          "name": "Ship Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m137_ball_path",
+          "name": "Ball Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m138_ufo_path",
+          "name": "UFO Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m139_robot_path",
+          "name": "Robot Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m140_spider_path",
+          "name": "Spider Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m141_swing_path",
+          "name": "Swing Path",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m142_death_effect_preview",
+          "name": "Death Effect Preview",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m143_trail_preview",
+          "name": "Trail Preview",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m144_wave_trail_preview",
+          "name": "Wave Trail Preview",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m145_player_position_marker",
+          "name": "Player Position Marker",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m146_object_position_marker",
+          "name": "Object Position Marker",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m147_camera_bounds",
+          "name": "Camera Bounds",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m148_level_bounds",
+          "name": "Level Bounds",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m149_safe_area_overlay",
+          "name": "Safe Area Overlay",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m150_grid_overlay",
+          "name": "Grid Overlay",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m151_grid_snap_guide",
+          "name": "Grid Snap Guide",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m152_color_picker_overlay",
+          "name": "Color Picker Overlay",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m153_rgb_display",
+          "name": "RGB Display",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m154_fps_counter",
+          "name": "FPS Counter",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m155_cps_counter",
+          "name": "CPS Counter",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m156_progress_bar",
+          "name": "Progress Bar",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m157_level_stats_panel",
+          "name": "Level Stats Panel",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m158_visual_theme",
+          "name": "Visual Theme",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m159_minimal_hud",
+          "name": "Minimal HUD",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m160_high_contrast_hud",
+          "name": "High Contrast HUD",
+          "category": "Visuals",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    },
+    {
+      "name": "Level & Editor",
+      "modules": [
+        {
+          "id": "m161_editor_grid",
+          "name": "Editor Grid",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m162_editor_coordinates",
+          "name": "Editor Coordinates",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m163_object_counter",
+          "name": "Object Counter",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m164_object_id_display",
+          "name": "Object ID Display",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m165_object_selection_info",
+          "name": "Object Selection Info",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m166_object_search",
+          "name": "Object Search",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m167_object_filter",
+          "name": "Object Filter",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m168_object_group_viewer",
+          "name": "Object Group Viewer",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m169_group_id_viewer",
+          "name": "Group ID Viewer",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m170_color_channel_viewer",
+          "name": "Color Channel Viewer",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m171_color_channel_search",
+          "name": "Color Channel Search",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m172_trigger_inspector",
+          "name": "Trigger Inspector",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m173_trigger_preview",
+          "name": "Trigger Preview",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m174_collision_preview",
+          "name": "Collision Preview",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m175_build_bounds",
+          "name": "Build Bounds",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m176_layer_viewer",
+          "name": "Layer Viewer",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m177_z_order_viewer",
+          "name": "Z Order Viewer",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m178_editor_ruler",
+          "name": "Editor Ruler",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m179_editor_guides",
+          "name": "Editor Guides",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m180_editor_snap_assist",
+          "name": "Editor Snap Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m181_editor_camera_reset",
+          "name": "Editor Camera Reset",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m182_editor_zoom_presets",
+          "name": "Editor Zoom Presets",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m183_editor_selection_lock",
+          "name": "Editor Selection Lock",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m184_editor_multi_select",
+          "name": "Editor Multi Select",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m185_editor_duplicate_assist",
+          "name": "Editor Duplicate Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m186_editor_align_assist",
+          "name": "Editor Align Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m187_editor_distribute_assist",
+          "name": "Editor Distribute Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m188_editor_mirror_assist",
+          "name": "Editor Mirror Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m189_editor_rotate_assist",
+          "name": "Editor Rotate Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m190_editor_scale_assist",
+          "name": "Editor Scale Assist",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m191_editor_copy_coordinates",
+          "name": "Editor Copy Coordinates",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m192_editor_paste_coordinates",
+          "name": "Editor Paste Coordinates",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m193_editor_object_notes",
+          "name": "Editor Object Notes",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m194_editor_bookmark",
+          "name": "Editor Bookmark",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m195_editor_bookmark_search",
+          "name": "Editor Bookmark Search",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m196_editor_undo_history",
+          "name": "Editor Undo History",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m197_editor_redo_history",
+          "name": "Editor Redo History",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m198_editor_test_marker",
+          "name": "Editor Test Marker",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m199_editor_statistics",
+          "name": "Editor Statistics",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m200_editor_workspace_profile",
+          "name": "Editor Workspace Profile",
+          "category": "Level & Editor",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    },
+    {
+      "name": "Utilities & Interface",
+      "modules": [
+        {
+          "id": "m201_quick_settings",
+          "name": "Quick Settings",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m202_client_toggle_key",
+          "name": "Client Toggle Key",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m203_menu_toggle_key",
+          "name": "Menu Toggle Key",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m204_module_search",
+          "name": "Module Search",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m205_module_categories",
+          "name": "Module Categories",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m206_favourite_modules",
+          "name": "Favourite Modules",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m207_recent_modules",
+          "name": "Recent Modules",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m208_module_profiles",
+          "name": "Module Profiles",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m209_profile_save",
+          "name": "Profile Save",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m210_profile_load",
+          "name": "Profile Load",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m211_profile_reset",
+          "name": "Profile Reset",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m212_settings_export",
+          "name": "Settings Export",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m213_settings_import",
+          "name": "Settings Import",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m214_configuration_backup",
+          "name": "Configuration Backup",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m215_configuration_restore",
+          "name": "Configuration Restore",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m216_theme_selector",
+          "name": "Theme Selector",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m217_accent_colour",
+          "name": "Accent Colour",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m218_menu_scale",
+          "name": "Menu Scale",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m219_menu_opacity",
+          "name": "Menu Opacity",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m220_compact_menu",
+          "name": "Compact Menu",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m221_show_tooltips",
+          "name": "Show Tooltips",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m222_show_module_descriptions",
+          "name": "Show Module Descriptions",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m223_show_module_status",
+          "name": "Show Module Status",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m224_sort_modules_a_z",
+          "name": "Sort Modules A-Z",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m225_sort_modules_by_category",
+          "name": "Sort Modules by Category",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m226_hide_disabled_modules",
+          "name": "Hide Disabled Modules",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m227_hide_unavailable_modules",
+          "name": "Hide Unavailable Modules",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m228_notifications",
+          "name": "Notifications",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m229_notification_position",
+          "name": "Notification Position",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m230_notification_duration",
+          "name": "Notification Duration",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m231_sound_effects",
+          "name": "Sound Effects",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m232_reduced_motion",
+          "name": "Reduced Motion",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m233_low_distraction_mode",
+          "name": "Low Distraction Mode",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m234_performance_monitor",
+          "name": "Performance Monitor",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m235_memory_monitor",
+          "name": "Memory Monitor",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m236_log_viewer",
+          "name": "Log Viewer",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m237_debug_overlay",
+          "name": "Debug Overlay",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m238_about_718m_client",
+          "name": "About 718M Client",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m239_check_for_updates",
+          "name": "Check for Updates",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        },
+        {
+          "id": "m240_reset_client_settings",
+          "name": "Reset Client Settings",
+          "category": "Utilities & Interface",
+          "implemented": false,
+          "description": "Planned module slot. This starter build stores the toggle, but does not apply a gameplay effect yet."
+        }
+      ]
+    }
+  ]
+}
