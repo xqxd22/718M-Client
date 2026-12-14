@@ -1,11 +1,87 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/MenuLayer.hpp>
+#include <Geode/modify/PlayLayer.hpp>
 
 using namespace geode::prelude;
 
-// Adds a small entry point to the Geometry Dash main menu.
-// The module behaviour is intentionally kept separate from this starter UI
-// so features can be implemented and tested one at a time.
+namespace {
+    bool settingEnabled(char const* key) {
+        return Mod::get()->getSettingValue<bool>(key);
+    }
+}
+
+// 718M Client's first set of working modules.
+// These options are applied locally and do not edit level data or online records.
+class $modify(SevenOneEightMPlayLayer, PlayLayer) {
+    struct Fields {
+        Ref<CCLabelBMFont> coordinateHUD;
+    };
+
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) {
+            return false;
+        }
+
+        // Gameplay module: begin each level in Practice Mode when requested.
+        if (settingEnabled("auto-practice")) {
+            this->togglePracticeMode(true);
+        }
+
+        // Visual modules: these are applied once when the level is created.
+        if (settingEnabled("hide-background-effects")) {
+            this->toggleBGEffectVisibility(false);
+        }
+        if (settingEnabled("hide-ghost-effect")) {
+            this->toggleGhostEffect(false);
+        }
+
+        // Interface module: live player position overlay.
+        auto label = CCLabelBMFont::create("", "chatFont.fnt");
+        if (label) {
+            auto winSize = CCDirector::get()->getWinSize();
+            label->setAnchorPoint({ 0.f, 1.f });
+            label->setScale(0.55f);
+            label->setOpacity(210);
+            label->setPosition({ 8.f, winSize.height - 8.f });
+            label->setZOrder(1000);
+            label->setID("718m-coordinate-hud"_spr);
+            this->addChild(label, 1000);
+            m_fields->coordinateHUD = label;
+        }
+
+        // Refresh at 10 Hz; there is no need to hook the full game update loop.
+        this->schedule(schedule_selector(SevenOneEightMPlayLayer::refresh718MHud), 0.1f);
+        this->refresh718MHud(0.f);
+        return true;
+    }
+
+    void refresh718MHud(float) {
+        // Keep this option live while a level is running.
+        if (m_player2) {
+            m_player2->setVisible(!settingEnabled("hide-player-two"));
+        }
+
+        auto label = m_fields->coordinateHUD.data();
+        if (!label) {
+            return;
+        }
+
+        bool showCoordinates = settingEnabled("show-coordinates");
+        label->setVisible(showCoordinates);
+        if (!showCoordinates || !m_player1) {
+            return;
+        }
+
+        auto message = fmt::format(
+            "718M  |  X: {:.0f}  Y: {:.0f}",
+            m_player1->getPositionX(),
+            m_player1->getPositionY()
+        );
+        label->setString(message.c_str());
+    }
+};
+
+// A small main-menu entry explains where to find the modules.
 class $modify(SevenOneEightMMenuLayer, MenuLayer) {
     bool init() {
         if (!MenuLayer::init()) {
@@ -14,13 +90,18 @@ class $modify(SevenOneEightMMenuLayer, MenuLayer) {
 
         auto menu = this->getChildByID("bottom-menu");
         if (!menu) {
-            log::warn("718M Client: bottom-menu was not found; entry button was skipped.");
+            // Fall back to the second CCMenu so the shortcut still works
+            // when another mod has not assigned the standard node ID.
+            menu = this->getChildByType<CCMenu>(1);
+        }
+        if (!menu) {
+            log::warn("718M Client: bottom menu was not found; skipping the menu shortcut.");
             return true;
         }
 
         auto sprite = CCSprite::createWithSpriteFrameName("GJ_infoIcon_001.png");
         if (!sprite) {
-            log::warn("718M Client: could not create the menu icon.");
+            log::warn("718M Client: the menu shortcut icon could not be created.");
             return true;
         }
 
@@ -41,10 +122,12 @@ class $modify(SevenOneEightMMenuLayer, MenuLayer) {
 
     void on718MButton(CCObject*) {
         FLAlertLayer::create(
-            "718M Client",
-            "718M Client v0.1.0 is loaded.\n\n"
-            "The starter contains a 240-slot module catalogue. Open the 718M Client mod settings to view the categories.\n\n"
-            "Module switches currently save preferences only; gameplay effects will be added in later builds.",
+            "718M Client v1.0.0",
+            "Your client is loaded.\n\n"
+            "Open Geode > Mods > 718M Client > Settings to configure the modules.\n\n"
+            "Included: Auto Practice, Player Coordinates HUD, Hide Background Effects, "
+            "Hide Ghost Effect, and Hide Player 2.\n\n"
+            "Some visual options apply when a level starts; restart the level after changing them.",
             "OK"
         )->show();
     }
